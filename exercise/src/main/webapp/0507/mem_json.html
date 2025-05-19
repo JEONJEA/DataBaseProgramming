@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>json 파일 읽기</title>
+</head>
+<script type = "text/javascript">
+	var dataRequest;
+	
+	dataRequest = new XMLHttpRequest();
+	dataRequest.open('GET', './mem_data.json');
+	dataRequest.onload = function() {
+		console.log(dataRequest.responseText);
+		jsonObject = JSON.parse(dataRequest.responseText);
+		
+		var str = "<table align='center' width='70%'>";
+		str += "<tr><th colspan=3>가입자 목록</th></tr>";
+		for(var i = 0; i < jsonObject.members.length; i++){
+			str += "<tr><td colspan=3><hr></td></tr>";
+			str += "<tr>";
+			str += "<td>" + jsonObject.members[i].id + "</td>";
+			str += "<td>" + jsonObject.members[i].pw + "</td>";
+			str += "<td>&nbsp;(" + jsonObject.members[i].name + ")</td>";
+			str += "</tr>";
+		}
+		str += "</table>";
+		var item = document.getElementById('data');
+		item.innerHTML = str;
+	}
+	dataRequest.send(null);
+	
+</script>
+
+<body>
+	<div id="data">
+	
+	</div>
+</body>
+</html>
