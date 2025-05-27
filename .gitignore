@@ -1,9 +1,10 @@
-echo "# Ignore Eclipse and build files"
+# Ignore Eclipse and build files
 
-echo ".classpath"
+.classpath
 
-echo ".project"
+.project
 
-echo ".settings/"
+.settings/
 
-echo "build/"
+build/
+
