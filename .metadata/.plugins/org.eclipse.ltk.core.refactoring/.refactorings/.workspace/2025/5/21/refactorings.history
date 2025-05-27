@@ -1,3 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<session version="1.0">&#x0A;<refactoring comment="Delete resource &apos;test/src/dto/User.xml&apos;" deleteContents="false" description="Delete resource &apos;test/src/dto/User.xml&apos;" element1="/test/src/dto/User.xml" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1747573247010"/>&#x0A;<refactoring comment="Rename resource &apos;test&apos; to &apos;test1&apos;" description="Rename resource &apos;test&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/test" name="test1" stamp="1747573625753" updateReferences="true"/>
-</session>

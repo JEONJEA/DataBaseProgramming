@@ -1,7 +1,0 @@
-{
-	"members" : [
-		{"id" : "aaa@xxx.yyy.com", "pw" : "1111", "name" : "홍길동"},
-		{"id" : "bbb@xxx.yyy.com", "pw" : "2222", "name" : "박나래"},
-		{"id" : "ccc@xxx.yyy.com", "pw" : "3333", "name" : "이기자"}
-	]
-}

@@ -1,8 +1,0 @@
-127.0.0.1 - - [19/May/2025:18:28:53 +0900] "GET / HTTP/1.1" 404 807
-0:0:0:0:0:0:0:1 - - [19/May/2025:18:28:59 +0900] "GET /exercise/WEB-INF/classes/ex6/Person.java HTTP/1.1" 404 721
-127.0.0.1 - - [19/May/2025:18:32:35 +0900] "GET / HTTP/1.1" 404 807
-0:0:0:0:0:0:0:1 - - [19/May/2025:18:32:37 +0900] "GET /exercise/ex6/4th.jsp HTTP/1.1" 500 2850
-0:0:0:0:0:0:0:1 - - [19/May/2025:18:33:01 +0900] "GET /exercise/ex6/1th.jsp HTTP/1.1" 500 2804
-0:0:0:0:0:0:0:1 - - [19/May/2025:18:33:12 +0900] "GET /exercise/WEB-INF/classes/ex6/Person.java HTTP/1.1" 404 721
-0:0:0:0:0:0:0:1 - - [19/May/2025:18:33:44 +0900] "GET /exercise/ex6/1th.jsp HTTP/1.1" 500 2804
-0:0:0:0:0:0:0:1 - - [19/May/2025:18:40:25 +0900] "GET /exercise/ex6/1th.jsp HTTP/1.1" 500 2804
