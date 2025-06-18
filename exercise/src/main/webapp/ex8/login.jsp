@@ -14,15 +14,18 @@
 	<div class="container" align="center">
 		<div class="col-md-4 col-md-offset-4">
 			<h5 class="form-signin-heading">아이디/패스워드를 입력하세요</h5>
-			<form class="form-signin" action="processLogin.jsp" method="post">
+			<form class="form-signin"
+				action="/exercise/bmcontrol?action=processLogin" method="post">
 				<div class="form-group">
-					<label for="inputUserName" class="sr-only">User Name</label> 
-					<input type="text" class="form-control" placeholder="ID" name="id" required autofocus>
+					<label for="inputUserName" class="sr-only">User Name</label> <input
+						type="text" class="form-control" placeholder="ID" name="id"
+						required autofocus>
 				</div>
 				<div class="form-group">
-					<label for="inputPassword" class="sr-only">Password</label> 
-					<input type="password" class="form-control" placeholder="Password" name="password" required>
-				</div>		
+					<label for="inputPassword" class="sr-only">Password</label> <input
+						type="password" class="form-control" placeholder="Password"
+						name="password" required>
+				</div>
 				<button class="btn btn btn-lg btn-success btn-block" type="submit">로그인</button>
 			</form>
 		</div>

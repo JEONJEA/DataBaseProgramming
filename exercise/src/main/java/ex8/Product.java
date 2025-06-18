@@ -1,10 +1,8 @@
-﻿package ex8;
+package ex8;
 
-import java.io.Serializable;
 
-public class Product implements Serializable {
 
-	private static final long serialVersionUID = -4274700572038677000L;
+public class Product {
 
 	private String productId;		//도서 아이디
 	private String pname;			//도서명
@@ -15,15 +13,18 @@ public class Product implements Serializable {
 	private long unitsInStock; 		//재고수 
 	private String condition; 		//신상도서 or 중고도서 or 재생도서
 
-	public Product() {
-		super();
-	}
+	public Product(String productId, String pname, Integer unitPrice, String description, String
+			manufacturer, String category, long unitsInStock, String condition) {
+			this.productId = productId;
+			this.pname = pname;
+			this.unitPrice = unitPrice;
+			this.description = description;
+			this.manufacturer = manufacturer;
+			this.category = category;
+			this.unitsInStock = unitsInStock;
+			this.condition = condition;
+			}
 
-	public Product(String productId, String pname, Integer unitPrice) {
-		this.productId = productId;
-		this.pname = pname;
-		this.unitPrice = unitPrice;
-	}
 
 	public String getProductId() {
 		return productId;
