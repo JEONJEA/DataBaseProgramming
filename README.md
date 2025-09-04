@@ -1,2 +1,2 @@
 # DatabaseProgramming
-25-1 database programming
+25-1 데이터베이스 프로그래밍
